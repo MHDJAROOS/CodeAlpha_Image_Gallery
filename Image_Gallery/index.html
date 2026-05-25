@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="gallery-container">
+        <header>
+            <h1>Image Gallery</h1>
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="animals">Animals</button>
+                <button class="filter-btn" data-filter="urban">Urban</button>
+                <button class="filter-btn" data-filter="uploaded">My Photos</button>
+                <button id="uploadBtn" class="upload-btn">📤 Upload Photos</button>
+                <input id="fileInput" type="file" multiple accept="image/*" style="display: none;">
+            </div>
+        </header>
+
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Gallery items will be populated here -->
+        </div>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="close-btn">&times;</span>
+        <button class="nav-btn prev-btn">&larr;</button>
+        <div class="lightbox-content">
+            <img id="lightboxImg" src="" alt="Gallery Image">
+            <div class="image-info">
+                <span id="imageCounter"></span>
+                <p id="imageTitle"></p>
+                <p id="imageDescription"></p>
+            </div>
+        </div>
+        <button class="nav-btn next-btn">&rarr;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
