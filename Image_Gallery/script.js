@@ -16,7 +16,7 @@ const images = [
     },
     {
         id: 3,
-        src: 'https://plus.unsplash.com/premium_photo-1683910767532-3a25b821f7ae?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZnJlZSUyMGltYWdlc3xlbnwwfHwwfHx8MA%3D%3D',
+        src: 'https://images.unsplash.com/photo-1497752531616-c3afd9760a11?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGFuaW1hbHxlbnwwfHwwfHx8MA%3D%3D',
         title: 'Wildlife Wonder',
         description: 'Majestic lion in nature',
         category: 'animals'
@@ -30,14 +30,14 @@ const images = [
     },
     {
         id: 5,
-        src: 'https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=500&h=500&fit=crop',
+        src: 'https://images.unsplash.com/photo-1707776099515-ec92a35c808f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fHVyYmVufGVufDB8fDB8fHww',
         title: 'Urban Architecture',
         description: 'Modern city skyline',
         category: 'urban'
     },
     {
         id: 6,
-        src: 'https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=500&h=500&fit=crop',
+        src: 'https://images.unsplash.com/photo-1589656966895-2f33e7653819?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGFuaW1hbHxlbnwwfHwwfHx8MA%3D%3D',
         title: 'Wildlife Portrait',
         description: 'Close-up of exotic bird',
         category: 'animals'
@@ -100,7 +100,7 @@ const images = [
     },
     {
         id: 15,
-        src: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop',
+        src: 'https://media.istockphoto.com/id/675459140/photo/singapore-central-business-district-skyline-at-blue-hour.webp?a=1&b=1&s=612x612&w=0&k=20&c=4etaAjf-a1dEMw2XNrKbN5KkpoaxmR8CUXwJRa-E-QM=',
         title: 'Street Photography',
         description: 'Urban street moments',
         category: 'urban'
@@ -338,8 +338,8 @@ const images = [
     },
     {
         id: 49,
-        src: 'https://images.unsplash.com/photo-1627287814858-f481e1c1e5c7?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8YmVlJTIwb24lMjBmbG93ZXIlMjB3YWxscGFwZXJ8ZW58MHx8MHx8fDA%3D',
-        title: 'Bee on Flower',
+        src: 'https://plus.unsplash.com/premium_photo-1675715924047-a9cf6c539d9b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjV8fGFuaW1hbHxlbnwwfHwwfHx8MA%3D%3D',
+        title: 'Snake',
         description: 'Natural pollination in action',
         category: 'animals'
     },
